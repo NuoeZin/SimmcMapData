@@ -34,8 +34,8 @@ MIT [License](LICENSE)
 ## 说明
 上线缓存地图站
 
-* **SIMMC 网页地图（支持下载离线副本）：** [https://simap.huimer.top/](https://smap.huimer.top/)
-* **国家信息纯文本汇总（免 JS 直读）：** [https://simap.huimer.top/ai-countries.txt](https://smap.huimer.top/ai-countries.txt)
+* **SIMMC 网页地图（支持下载离线副本）：** [https://simap.huimer.top/](https://simap.huimer.top/)
+* **国家信息纯文本汇总（免 JS 直读）：** [https://simap.huimer.top/ai-countries.txt](https://simap.huimer.top/ai-countries.txt)
 
 此项目带有娱乐性，所提供的排行榜只有基础参考价值
  
